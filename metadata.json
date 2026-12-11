@@ -1,0 +1,6 @@
+{
+  "name": "Cosecha Justa — Canastas Agroecológicas de Cotopaxi a Quito",
+  "description": "Prototipo interactivo MVP de Cosecha Justa: suscripción de canastas agroecológicas directas de pequeños agricultores de Cotopaxi hacia hogares de Quito, calculadora de impacto social y simulador financiero para evaluación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
