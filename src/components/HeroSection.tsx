@@ -145,7 +145,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onStartOrder }) => {
           {/* Right: Editorial Photography Visual Anchor */}
           <div className="lg:col-span-6 relative rounded-2xl overflow-hidden border border-[#D8DFD5] bg-gradient-to-br from-[#1B6B45]/25 to-[#14221C] min-h-[340px]">
             <motion.img
-              src="/src/assets/images/hero_cotopaxi_harvest_1797003269616.jpg"
+              src="./src/assets/images/hero_cotopaxi_harvest_1797003269616.jpg"
               alt="Terrazas agroecológicas de Cotopaxi al amanecer con cultivo de brócoli y zanahorias"
               referrerPolicy="no-referrer"
               initial={{ scale: 1.04 }}

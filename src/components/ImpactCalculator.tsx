@@ -54,7 +54,7 @@ export const ImpactCalculator: React.FC = () => {
           <div className="lg:col-span-5 space-y-5">
             <div className="rounded-xl overflow-hidden border border-[#D8DFD5] bg-[#14221C] relative aspect-[16/10]">
               <img
-                src="/src/assets/images/farmer_cotopaxi_portrait_1797003270452.jpg"
+                src="./src/assets/images/farmer_cotopaxi_portrait_1797003270452.jpg"
                 alt="Familias productoras de Cotopaxi beneficiarias directas de Cosecha Justa"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"

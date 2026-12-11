@@ -26,15 +26,15 @@ interface BasketConfiguratorProps {
 
 const PLAN_IMAGES: Record<BasketPlan['id'], { src: string; alt: string }> = {
   pareja: {
-    src: '/src/assets/images/andean_produce_macro_1797003272977.jpg',
+    src: './src/assets/images/andean_produce_macro_1797003272977.jpg',
     alt: 'Cultivos andinos seleccionados sobre piedra volcánica y lino natural',
   },
   familiar: {
-    src: '/src/assets/images/basket_familiar_showcase_1797003269554.jpg',
+    src: './src/assets/images/basket_familiar_showcase_1797003269554.jpg',
     alt: 'Canasta Familiar Base de madera con vegetales frescos, mora andina y quinua',
   },
   corporativa: {
-    src: '/src/assets/images/quito_family_table_1797003271393.jpg',
+    src: './src/assets/images/quito_family_table_1797003271393.jpg',
     alt: 'Canasta Extendida servida en mesa iluminada frente a las montañas de Quito',
   },
 };

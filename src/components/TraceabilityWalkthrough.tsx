@@ -5,19 +5,19 @@ import { CheckCircle2, MapPin, ThermometerSnowflake } from 'lucide-react';
 
 const STAGE_MEDIA = [
   {
-    src: '/src/assets/images/quito_family_table_1797003271393.jpg',
+    src: './src/assets/images/quito_family_table_1797003271393.jpg',
     alt: 'Hogar en Quito planificando su suscripción semanal de alimentos frescos',
   },
   {
-    src: '/src/assets/images/farmer_cotopaxi_portrait_1797003270452.jpg',
+    src: './src/assets/images/farmer_cotopaxi_portrait_1797003270452.jpg',
     alt: 'Pequeños agricultores de Cotopaxi en el acopio directo en finca',
   },
   {
-    src: '/src/assets/images/cold_chain_bodega_1797003271213.jpg',
+    src: './src/assets/images/cold_chain_bodega_1797003271213.jpg',
     alt: 'Clasificación en bodega del sur de Quito con balanzas y cámara fría',
   },
   {
-    src: '/src/assets/images/basket_familiar_showcase_1797003269554.jpg',
+    src: './src/assets/images/basket_familiar_showcase_1797003269554.jpg',
     alt: 'Canasta agroecológica armada lista para entrega refrigerada en Quito',
   },
 ];

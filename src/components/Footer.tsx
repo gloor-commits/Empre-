@@ -30,7 +30,7 @@ export const Footer: React.FC = () => {
             <h3 className="text-xs font-semibold text-[#9ED6B7]">Documentación de respaldo</h3>
             <div className="mt-2.5 flex flex-col gap-2 text-sm">
               <a
-                href="/assets/aistudio/Cosecha_Justa__Presentacio_n_Ejecutiva_de_Impacto_5cfe8dd0.pdf"
+                href="./assets/aistudio/Cosecha_Justa__Presentacio_n_Ejecutiva_de_Impacto_5cfe8dd0.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-[#C6D1CB] hover:text-white transition-colors"
@@ -39,7 +39,7 @@ export const Footer: React.FC = () => {
                 <span>Presentación Ejecutiva (PDF)</span>
               </a>
               <a
-                href="/assets/aistudio/Informe_Final_Cosecha_Justa_1_bbf363b7.pdf"
+                href="./assets/aistudio/Informe_Final_Cosecha_Justa_1_bbf363b7.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-[#C6D1CB] hover:text-white transition-colors"
